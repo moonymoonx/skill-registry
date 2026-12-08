@@ -1,0 +1,15 @@
+# skill-packs.txt - the central list of skill packs. One line per pack.
+# Columns are separated by |   (lines starting with # are comments)
+#
+# name | source | pinned commit (full sha) | agents | enabled
+#
+#   source  = GitHub owner/repo, or owner/repo/subpath if the skills sit in a subfolder
+#   agents  = which agents get it, comma separated: gemini, antigravity, claude
+#             (gemini/antigravity: copied into .agents/skills/.  claude: listed in the Claude marketplace below)
+#   enabled = yes or no   (no = kept in the list but not installed)
+#
+# A repo can add or override lines for itself in its own file: skill-packs.local.txt (same format).
+# To switch a pack off for one repo, repeat its name there with enabled = no.
+
+pstack     | backnotprop/pstack | f9979ee91521d0aaeadf7354f0b15c08f8a231fe | gemini, antigravity, claude | yes
+impeccable | pbakaus/impeccable | 9d90628c5105fdfc38c059bdd6c383c104bc5958 | gemini, antigravity, claude | yes
